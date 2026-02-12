@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* This automatically creates the .font-brand utility */
+  --font-brand: "Fredoka", sans-serif;
+
+  /* This automatically creates the .font-cursive utility */
+  --font-cursive: "Pacifico", cursive;
+
+  /* You can also add custom valentine colors here! */
+  --color-valentine-pink: #ff69b4;
+  --color-deep-red: #8b0000;
+}
+
+html {
+  background-color: black;
+}
